@@ -1,0 +1,11 @@
+
+{
+  "name": "Bäckerei Kohlmann GmbH",
+  "description": "Befindet sich in Universität Heidelberg",
+  "type": "BAKERY",
+  "campus": "INF",
+  "street": "Im Neuenheimer Feld",
+  "houseNumber": 370,
+  "postalCode": 69120,
+  "city": "Heidelberg"
+}
